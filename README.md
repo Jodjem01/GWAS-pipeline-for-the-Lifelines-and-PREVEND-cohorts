@@ -11,3 +11,6 @@ The workflow aims to simplify and automate data preparation, GWAS execution, qua
 - [ ] Interactive GWAS configuration wizard
 - [ ] Automated submission for multiple GWAS analyses (using SLURM)
 - [ ] Sex-stratified and combined analyses
+
+# Note
+This page is still under development. More features coming soon...
